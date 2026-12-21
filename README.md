@@ -93,6 +93,7 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| [**Student Management System**](https://github.com/roshaniist/student-management-system) | Full-stack Student Management System with role-based dashboards for Admin, Teacher, Parent and Student. Includes student and teacher management, classroom assignments, attendance tracking, academic reports, leave management, JWT authentication and role-based authorization. | Java 21, Spring Boot, Spring Security, JWT, Hibernate, Maven, PostgreSQL, Angular, TypeScript |
 | [**Human Resource Management System (EPMS)**](https://github.com/roshaniist/Human-Resource-Management-System-Full-Stack-Application) | Enterprise HRMS application for managing employees, departments, projects, tasks, attendance, leave, payroll, performance, documents, reports, notifications and IT support. Includes JWT authentication and role-based authorization. | Java 21, Spring Boot, Spring Security, JWT, Hibernate, PostgreSQL, Angular, Docker |
 | [**gfg-potd**](https://github.com/roshaniist/gfg-potd) | Daily GeeksforGeeks Problem of the Day solutions with Java implementations. | Java, DSA |
 | [**Expense Tracker Application**](https://github.com/roshaniist/Expense-Tracker-Application) | Manage daily expenses with category filtering and CRUD operations. | Java, Spring Boot, MySQL, Hibernate |
